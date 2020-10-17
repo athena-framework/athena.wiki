@@ -1,5 +1,4 @@
   * [Home](https://github.com/athena-framework/athena/wiki/Home)
-  * [Architecture](https://github.com/athena-framework/athena/wiki/Architecture)
   * [Cookbook](https://github.com/athena-framework/athena/wiki/Cookbook)
     * [Listeners](https://github.com/athena-framework/athena/wiki/Cookbook%3A-Listeners)
     * [ParamConverters](https://github.com/athena-framework/athena/wiki/Cookbook%3A-ParamConverters)
